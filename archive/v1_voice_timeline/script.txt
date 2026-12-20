@@ -1,0 +1,9 @@
+[hook] He hauled three giant mirrors up a mountain to move the sun.
+[valley] You see, his town sits so deep in a valley [grey] that for almost six months, no sunlight reaches the ground.
+[century] A century earlier, the founder had the same idea. [aim] But nobody could keep a mirror aimed, [cable] so he built a cable car instead.
+[artist] Then the artist brings it up again. [mayor] The mayor laughs, “Just ride the cable car. Next you’ll order sunsets.”
+[first] Weeks later, the first mirror lights up, and the square stays grey.
+[mirrors] One mirror. Then two. Then three, [heli] flown in by helicopter.
+[wait] “Wait, a mirror can’t make sun, can it?”
+[redirect] You see, it doesn’t make light, it just redirects it. [hand] Like a hand mirror flashing a dot on a wall. [auto] And a computer re-aims it every ten seconds.
+[sun2] The sun finally comes to the valley, [turns] and the whole town learns to take turns.

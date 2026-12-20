@@ -1,0 +1,55 @@
+{
+ "duration": 41.533,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This island built a bridge\u2026 for crabs.",
+   "start": 0.1,
+   "end": 2.646
+  },
+  {
+   "i": 1,
+   "text": "Every year, millions of red crabs march from the rainforest to the ocean. A road cuts through their path. So Christmas Island rebuilt the crossing around them.",
+   "start": 2.906,
+   "end": 12.443
+  },
+  {
+   "i": 2,
+   "text": "The crabs pour out of the trees in a living red carpet. Cars stop. The migration does not.",
+   "start": 12.683,
+   "end": 18.245
+  },
+  {
+   "i": 3,
+   "text": "They did not move the crabs. They moved the crossing\u2026 five metres into the air.",
+   "start": 18.535,
+   "end": 22.945
+  },
+  {
+   "i": 4,
+   "text": "In twenty fifteen, a bridge went up just for crabs, with tunnels under the road and barriers guiding them in.",
+   "start": 23.185,
+   "end": 29.45
+  },
+  {
+   "i": 5,
+   "text": "During migration, roads can close. The crabs do not give way. People do.",
+   "start": 29.71,
+   "end": 34.215
+  },
+  {
+   "i": 6,
+   "text": "And the red carpet reaches the sea, over the bridge built for crabs.",
+   "start": 34.505,
+   "end": 38.712
+  },
+  {
+   "i": 7,
+   "text": "Would your town stop traffic for them?",
+   "start": 39.052,
+   "end": 40.993
+  }
+ ]
+}

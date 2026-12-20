@@ -1,0 +1,61 @@
+{
+ "duration": 45.963,
+ "voice": "am_michael",
+ "speed": 1.2,
+ "lines": [
+  {
+   "i": 0,
+   "text": "He hauled three giant mirrors up a mountain to move the sun.",
+   "start": 0.1,
+   "end": 3.349
+  },
+  {
+   "i": 1,
+   "text": "You see, his town sits so deep in a valley that for almost six months, no sunlight reaches the ground.",
+   "start": 3.719,
+   "end": 9.444
+  },
+  {
+   "i": 2,
+   "text": "A century earlier, the founder had the same idea. But nobody could keep a mirror aimed, so he built a cable car instead.",
+   "start": 9.714,
+   "end": 16.227
+  },
+  {
+   "i": 3,
+   "text": "Then the artist brings it up again. The mayor laughs, \u201cJust ride the cable car. Next you\u2019ll order sunsets.\u201d",
+   "start": 16.497,
+   "end": 22.496
+  },
+  {
+   "i": 4,
+   "text": "Weeks later, the first mirror lights up, and the square stays grey.",
+   "start": 22.716,
+   "end": 26.193
+  },
+  {
+   "i": 5,
+   "text": "One mirror. Then two. Then three, flown in by helicopter.",
+   "start": 26.313,
+   "end": 29.863
+  },
+  {
+   "i": 6,
+   "text": "\u201cWait, a mirror can\u2019t make sun, can it?\u201d",
+   "start": 30.133,
+   "end": 32.08
+  },
+  {
+   "i": 7,
+   "text": "You see, it doesn\u2019t make light, it just redirects it. Like a hand mirror flashing a dot on a wall. And a computer re-aims it every ten seconds.",
+   "start": 32.4,
+   "end": 39.944
+  },
+  {
+   "i": 8,
+   "text": "The sun finally comes to the valley, and the whole town learns to take turns.",
+   "start": 40.564,
+   "end": 45.543
+  }
+ ]
+}

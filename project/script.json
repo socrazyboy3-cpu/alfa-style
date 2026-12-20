@@ -1,0 +1,222 @@
+{
+ "title": "The Sun Mirrors (Rjukan)",
+ "voice": "am_michael",
+ "speed": 1.2,
+ "lead": 0.1,
+ "outro": 0.3,
+ "gap": 0.12,
+ "room": 0.1,
+ "vary": 0.02,
+ "lines": [
+  {
+   "text": "He hauled three giant mirrors up a mountain to move the sun.",
+   "pitch": -0.5,
+   "parts": [
+    {
+     "say": "He hauled three giant mirrors up a mountain",
+     "speed": 1.171,
+     "pause": 0.105
+    },
+    {
+     "say": "to move the sun.",
+     "speed": 0.9,
+     "gain": 1.1
+    }
+   ]
+  },
+  {
+   "text": "You see, his town sits so deep in a valley that for almost six months, no sunlight reaches the ground.",
+   "pre": 0.25,
+   "parts": [
+    {
+     "say": "You see,",
+     "speed": 1.171,
+     "pause": 0.126
+    },
+    {
+     "say": "his town sits so deep in a valley",
+     "speed": 1.278,
+     "pause": 0.07
+    },
+    {
+     "say": "that for almost six months,",
+     "speed": 1.05,
+     "gain": 1.05,
+     "pause": 0.105
+    },
+    {
+     "say": "no sunlight reaches the ground.",
+     "speed": 0.95,
+     "gain": 1.1
+    }
+   ]
+  },
+  {
+   "text": "A century earlier, the founder had the same idea. But nobody could keep a mirror aimed, so he built a cable car instead.",
+   "pre": 0.15,
+   "parts": [
+    {
+     "say": "A century earlier,",
+     "speed": 1.225,
+     "pause": 0.084
+    },
+    {
+     "say": "the founder had the same idea.",
+     "speed": 1.278,
+     "pause": 0.14
+    },
+    {
+     "say": "But nobody could keep a mirror aimed,",
+     "speed": 1.278,
+     "pause": 0.07
+    },
+    {
+     "say": "so he built a cable car instead.",
+     "speed": 1.0,
+     "gain": 1.05
+    }
+   ]
+  },
+  {
+   "text": "Then the artist brings it up again. The mayor laughs, “Just ride the cable car. Next you’ll order sunsets.”",
+   "break": true,
+   "pre": 0.15,
+   "parts": [
+    {
+     "say": "Then the artist brings it up again.",
+     "speed": 1.278,
+     "pause": 0.105
+    },
+    {
+     "say": "The mayor laughs,",
+     "speed": 1.278,
+     "pause": 0.14
+    },
+    {
+     "say": "Just ride the cable car.",
+     "speed": 1.225,
+     "voice": "bm_george",
+     "pitch": -0.5,
+     "pause": 0.14
+    },
+    {
+     "say": "Next you'll order sunsets.",
+     "speed": 1.0,
+     "voice": "bm_george",
+     "pitch": -0.5,
+     "gain": 1.05
+    }
+   ]
+  },
+  {
+   "text": "Weeks later, the first mirror lights up, and the square stays grey.",
+   "pre": 0.1,
+   "parts": [
+    {
+     "say": "Weeks later,",
+     "speed": 1.28,
+     "pause": 0.07
+    },
+    {
+     "say": "the first mirror lights up,",
+     "speed": 1.28,
+     "pause": 0.084
+    },
+    {
+     "say": "and the square stays grey.",
+     "speed": 1.0,
+     "gain": 1.05
+    }
+   ]
+  },
+  {
+   "text": "One mirror. Then two. Then three, flown in by helicopter.",
+   "parts": [
+    {
+     "say": "One mirror.",
+     "speed": 1.225,
+     "pause": 0.126
+    },
+    {
+     "say": "Then two.",
+     "speed": 1.278,
+     "pause": 0.126
+    },
+    {
+     "say": "Then three,",
+     "speed": 1.278,
+     "pause": 0.07
+    },
+    {
+     "say": "flown in by helicopter.",
+     "speed": 1.278
+    }
+   ]
+  },
+  {
+   "text": "“Wait, a mirror can’t make sun, can it?”",
+   "break": true,
+   "pre": 0.15,
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.5,
+   "energy": 0.3,
+   "say": "Wait... a mirror can't make sun, can it?"
+  },
+  {
+   "text": "You see, it doesn’t make light, it just redirects it. Like a hand mirror flashing a dot on a wall. And a computer re-aims it every ten seconds.",
+   "pre": 0.2,
+   "parts": [
+    {
+     "say": "You see,",
+     "speed": 1.171,
+     "pause": 0.14
+    },
+    {
+     "say": "it doesn't make light,",
+     "speed": 1.225,
+     "pause": 0.084
+    },
+    {
+     "say": "it just redirects it.",
+     "speed": 0.95,
+     "gain": 1.08,
+     "pause": 0.25
+    },
+    {
+     "say": "Like a hand mirror flashing a dot on a wall.",
+     "speed": 1.278,
+     "pause": 0.154
+    },
+    {
+     "say": "And a computer re-aims it every ten seconds.",
+     "speed": 1.278
+    }
+   ]
+  },
+  {
+   "text": "The sun finally comes to the valley, and the whole town learns to take turns.",
+   "pre": 0.5,
+   "breath": true,
+   "pitch": -1.2,
+   "parts": [
+    {
+     "say": "The sun finally comes to the valley,",
+     "speed": 0.98,
+     "pause": 0.154
+    },
+    {
+     "say": "and the whole town",
+     "speed": 0.95,
+     "pause": 0.042
+    },
+    {
+     "say": "learns to take turns.",
+     "speed": 0.85,
+     "gain": 1.15,
+     "pause": 0.0
+    }
+   ]
+  }
+ ]
+}
