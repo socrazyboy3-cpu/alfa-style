@@ -49,3 +49,12 @@ User correctly flagged Crab Bridge did not fully follow the rules from the refer
 - Approval update (user 2026-12-20): user does not need to approve every time. Standing permission: after script/stills direction is set, build and publish to Instagram + YouTube without waiting for per-video approval, then report links + tracking. Still show finished video and results. Comment replies still draft-first unless user says otherwise.
 - Comment replies auto (user 2026-12-20): reply to real viewer comments automatically with warm specific reply + follow-up question, no per-reply approval. No fake/bait comments. Report replies in monitoring checks.
 - Approval FINAL (user 2026-12-20, supersedes above): comment replies AUTO, GitHub push AUTO, but VIDEO publishing goes through user — show finished video, publish only after user approval.
+
+## Posting schedule (researched 2026-12-20, India audience)
+- Frequency: 3 videos/week to start (best views-per-post at 2-4/week; daily only if quality holds; never filler/spam, each video distinct).
+- Days: Tuesday, Thursday, Saturday (test 3-4 weeks, compare own insights, adjust with evidence).
+- Times IST: YouTube Shorts 6:30-7:00 PM (indexed before 8pm-midnight prime), Instagram Reels 7:30 PM (7-9pm peak, rides late-night scroll). Sunday 10am-12pm / 7-10pm also strong.
+- Consistency > bursts. No penalty for gaps; weak video hurts more than missed slot.
+- Schedule builds so finished video goes to user for approval before slot; publish in window after approval.
+- Schedule update (user 2026-12-20): DAILY video, every day. Same times YT 6:30-7pm, IG 7:30pm IST. Build ahead backlog, quality rules still pass every video; if a video cannot pass rules, tell user instead of posting filler.
+- Schedule update 2 (user 2026-12-20): 3 videos/day. Slots IST: 12:30pm lunch, 6:30pm YT/7:30pm IG prime, 9:30pm late scroll (IG+YT staggered). Each distinct topic/format, rules pass, backlog build ahead. Warn user: volume buys chances, per-video views may dip, quality/token limits real; measure and adjust with evidence.
