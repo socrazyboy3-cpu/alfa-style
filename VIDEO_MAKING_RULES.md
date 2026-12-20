@@ -42,3 +42,7 @@ Hook → Lock-in zone (2-3 sentences, stakes + promise) → Body 1 → Rehook 1 
 
 ## Backup
 - Push every update to private GitHub repo socrazyboy3-cpu/alfa-style (text snapshot; binary voice/images excluded).
+
+## Audit note (2026-12-20)
+User correctly flagged Crab Bridge did not fully follow the rules from the reference discussions: script structure was followed, but visual detail was washed out (Lite look, flat sets, empty frame areas), camera movement was weak/static in places, and mid-video retention dropped (9s avg watch). Video 3 must pass every rule above before render, with stills + camera-move check shown to user first.
+- Rule governance (user, 2026-12-20): apply these rules in EVERY video so views increase. Rules may be changed only after trial results / finding a better way — test, measure (1h/24h/72h/7d), then update the rule with evidence.
