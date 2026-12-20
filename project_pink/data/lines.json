@@ -1,0 +1,73 @@
+{
+ "duration": 41.604,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This lake was bright pink. Then one storm took its colour.",
+   "start": 0.3,
+   "end": 3.559
+  },
+  {
+   "i": 1,
+   "text": "Lake Hillier in Australia stayed bubble-gum pink for over two hundred years.",
+   "start": 3.809,
+   "end": 8.276
+  },
+  {
+   "i": 2,
+   "text": "In twenty twenty-two, heavy rain flooded it, and the pink vanished.",
+   "start": 8.526,
+   "end": 12.112
+  },
+  {
+   "i": 3,
+   "text": "The colour was alive.",
+   "start": 12.362,
+   "end": 13.583
+  },
+  {
+   "i": 4,
+   "text": "Salt-loving microbes made red pigments to survive water about eight times saltier than the ocean.",
+   "start": 13.833,
+   "end": 19.892
+  },
+  {
+   "i": 5,
+   "text": "The rain diluted the salt.",
+   "start": 20.142,
+   "end": 21.635
+  },
+  {
+   "i": 6,
+   "text": "The microbes lost the extreme home they needed, so the lake turned grey-blue.",
+   "start": 21.885,
+   "end": 26.093
+  },
+  {
+   "i": 7,
+   "text": "Scientists say evaporation may bring the pink back, but it could take five to ten years.",
+   "start": 26.343,
+   "end": 31.507
+  },
+  {
+   "i": 8,
+   "text": "One more huge downpour could reset the clock.",
+   "start": 31.757,
+   "end": 34.279
+  },
+  {
+   "i": 9,
+   "text": "A lake can lose its colour like a light switching off.",
+   "start": 34.529,
+   "end": 37.246
+  },
+  {
+   "i": 10,
+   "text": "Would you travel to see it pink, or is grey still worth it?",
+   "start": 37.496,
+   "end": 40.554
+  }
+ ]
+}

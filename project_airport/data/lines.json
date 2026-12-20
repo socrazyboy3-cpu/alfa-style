@@ -1,0 +1,55 @@
+{
+ "duration": 44.643,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "He lived in an airport... for eighteen years.",
+   "start": 0.25,
+   "end": 2.655
+  },
+  {
+   "i": 1,
+   "text": "Mehran Karimi Nasseri arrived in Paris in nineteen eighty-eight, with no papers to enter France, or leave. So Terminal One became his home.",
+   "start": 2.874,
+   "end": 12.053
+  },
+  {
+   "i": 2,
+   "text": "He slept on a red bench. His things lived in boxes. He wrote in his journal while millions rushed past, going somewhere.",
+   "start": 12.273,
+   "end": 19.435
+  },
+  {
+   "i": 3,
+   "text": "Years later, papers finally came. He refused to sign them, and stayed.",
+   "start": 19.655,
+   "end": 23.97
+  },
+  {
+   "i": 4,
+   "text": "Staff knew him by name. Travellers brought food, books, a radio. That red bench became his address.",
+   "start": 24.19,
+   "end": 30.597
+  },
+  {
+   "i": 5,
+   "text": "His story loosely inspired the film The Terminal. He left only in two thousand six, when illness took him to hospital.",
+   "start": 30.817,
+   "end": 38.014
+  },
+  {
+   "i": 6,
+   "text": "Everyone there was going somewhere. He was already home.",
+   "start": 38.234,
+   "end": 41.194
+  },
+  {
+   "i": 7,
+   "text": "Could you survive one month living in an airport?",
+   "start": 41.414,
+   "end": 43.723
+  }
+ ]
+}
