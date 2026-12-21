@@ -1,0 +1,51 @@
+{
+ "title": "Barbarik",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.15,
+ "outro": 0.7,
+ "gap": 0.22,
+ "room": 0.08,
+ "vary": 0.02,
+ "lines": [
+  {
+   "text": "Barbarik: the warrior Krishna feared before war began."
+  },
+  {
+   "text": "Krishna asked for his head."
+  },
+  {
+   "text": "Why? Barbarik, grandson of Bhima, carried only three arrows."
+  },
+  {
+   "text": "Each arrow could mark, then destroy, any target."
+  },
+  {
+   "text": "Whoever he joined would win."
+  },
+  {
+   "text": "But he had vowed to always fight for the weaker side."
+  },
+  {
+   "text": "Krishna saw the trap: each switch made the other side weaker, forever."
+  },
+  {
+   "text": "So Krishna came disguised as a Brahmin and tested him on a tree."
+  },
+  {
+   "text": "One arrow marked every leaf, even one hidden under Krishna's foot."
+  },
+  {
+   "text": "Then Krishna asked his guru dakshina: Barbarik's head."
+  },
+  {
+   "text": "Barbarik gave it, asking only to watch the war."
+  },
+  {
+   "text": "From a hill, his head watched Kurukshetra."
+  },
+  {
+   "text": "Was Krishna fair, or afraid?"
+  }
+ ]
+}

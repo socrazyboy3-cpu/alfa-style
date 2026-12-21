@@ -1,0 +1,61 @@
+{
+ "duration": 34.65,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Forest Man Jadav Payeng planted a forest bigger than Central Park.",
+   "start": 0.15,
+   "end": 4.364
+  },
+  {
+   "i": 1,
+   "text": "One teenager. One dead sandbar. No team.",
+   "start": 4.584,
+   "end": 7.227
+  },
+  {
+   "i": 2,
+   "text": "In nineteen seventy-nine, floods left snakes dead on Majuli's barren sand.",
+   "start": 7.447,
+   "end": 12.228
+  },
+  {
+   "i": 3,
+   "text": "So he planted bamboo and trees every single day.",
+   "start": 12.448,
+   "end": 15.421
+  },
+  {
+   "i": 4,
+   "text": "But one sapling cannot stop a river.",
+   "start": 15.641,
+   "end": 17.527
+  },
+  {
+   "i": 5,
+   "text": "For decades, he carried seeds across the Brahmaputra, and roots held the soil.",
+   "start": 17.747,
+   "end": 22.28
+  },
+  {
+   "i": 6,
+   "text": "Then elephants, tigers, rhinos, deer, and birds returned to Molai forest.",
+   "start": 22.5,
+   "end": 27.159
+  },
+  {
+   "i": 7,
+   "text": "Five hundred fifty hectares, grown by one man.",
+   "start": 27.379,
+   "end": 30.386
+  },
+  {
+   "i": 8,
+   "text": "Could you plant a tree daily, like Forest Man Jadav Payeng?",
+   "start": 30.606,
+   "end": 34.08
+  }
+ ]
+}

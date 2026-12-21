@@ -1,0 +1,49 @@
+{
+ "duration": 34.91,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Zadar's Sea Organ plays itself. No musician, no electricity, just waves.",
+   "start": 0.25,
+   "end": 5.292
+  },
+  {
+   "i": 1,
+   "text": "In Croatia, marble steps sink into the Adriatic, and every wave makes them sing every single day.",
+   "start": 5.512,
+   "end": 11.875
+  },
+  {
+   "i": 2,
+   "text": "Architect Nikola Ba\u0161i\u0107 hid thirty-five tuned pipes beneath them in two thousand five.",
+   "start": 12.095,
+   "end": 17.315
+  },
+  {
+   "i": 3,
+   "text": "So where does the music come from?",
+   "start": 17.535,
+   "end": 19.137
+  },
+  {
+   "i": 4,
+   "text": "Waves squeeze air through the pipes, and random chords breathe out through the marble.",
+   "start": 19.357,
+   "end": 23.78
+  },
+  {
+   "i": 5,
+   "text": "Calm sea whispers. Storm sea roars.",
+   "start": 24.0,
+   "end": 26.422
+  },
+  {
+   "i": 6,
+   "text": "At sunset, crowds listen. Would you choose sunset calm, or wild storm roar, while Zadar's Sea Organ plays itself?",
+   "start": 26.642,
+   "end": 33.99
+  }
+ ]
+}
