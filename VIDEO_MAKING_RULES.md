@@ -58,3 +58,21 @@ User correctly flagged Crab Bridge did not fully follow the rules from the refer
 - Schedule builds so finished video goes to user for approval before slot; publish in window after approval.
 - Schedule update (user 2026-12-20): DAILY video, every day. Same times YT 6:30-7pm, IG 7:30pm IST. Build ahead backlog, quality rules still pass every video; if a video cannot pass rules, tell user instead of posting filler.
 - Schedule update 2 (user 2026-12-20): 3 videos/day. Slots IST: 12:30pm lunch, 6:30pm YT/7:30pm IG prime, 9:30pm late scroll (IG+YT staggered). Each distinct topic/format, rules pass, backlog build ahead. Warn user: volume buys chances, per-video views may dip, quality/token limits real; measure and adjust with evidence.
+
+## YouTube Shorts SEO (learned 2026-12-21)
+- Feed 61.5% views, search 8.8%, hashtags 0.03% — retention > SEO tricks
+- Title <60 chars, keyword first 3-5 words, accurate, limited emoji/caps
+- Description first 2 lines repeat keyword naturally, unique per video
+- 3-5 hashtags max in description, include #Shorts
+- Say topic aloud in first seconds (speech matched)
+- Hook first 2s, finish/loop rate decides feed push; shorter finishable > longer
+- APPROVED 2026-12-21: YouTube cut ~35s tighter, keyword spoken first 2s, loop ending to hook frame, keyword-first title. Instagram ~44s. Same story two edits.
+
+## Hashtags SEO (researched 2026-12-21)
+- IG cap 5 hashtags, labels not reach booster; caption keywords first line do discovery
+- Formula: 1 topic + 1 niche (#DidYouKnow/#InterestingFacts) + 1 India (#reelsindia for India topics) + 1 format (#trendingreels) + 1 specific place/name. No generic #viral #fyp spam.
+- YT: first 3 hashtags count, >15 ignored all; #Shorts + topic + #DidYouKnow
+- Spoken keyword + on-screen text frame1 mirror search phrase
+
+## Production planning (user 2026-12-21)
+- Plan 1 day in advance so laptop can keep up: tomorrow's 3 videos scripted/queued today, laptop renders/generates overnight, publish next day slots. WanGP measured ~2h27m ETA for 3.1s clip (2/15 steps at 23m) = overnight hero clips only, not same-day.
